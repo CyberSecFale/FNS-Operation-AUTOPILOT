@@ -20,3 +20,7 @@ If the shot fails, revise the start pose or simplify the action. Consider separa
 Only after each required shot passes, arrange the shots into a complete episode, check transitions and rights-cleared audio if used, and verify final media. A final episode and public release require separate approvals. No copyrighted background music or borrowed game clips should be added without rights.
 
 For hosted model documentation, start with the provider's official resources: [Runway Help Center](https://help.runwayml.com/). For local candidates, see the next guide.
+
+---
+
+**Attribution:** Operation AUTOPILOT — Bobby Falero, FALE Network Solutions ([falenetwork.com](https://falenetwork.com)). [Source repository](https://github.com/CyberSecFale/FNS-Operation-AUTOPILOT) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). AI-JAKK assisted with research and documentation. © 2026 FALE Network Solutions, to the extent it holds applicable rights.

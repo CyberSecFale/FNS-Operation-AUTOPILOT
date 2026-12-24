@@ -10,3 +10,7 @@ This is a generic, fictional practice prompt, not an unreleased project script o
 - **Validation:** receipt confirms successful generation; inspect actual clip, check physical slide, stable props and duration. If only face/background motion occurs, mark creative QA failed even if technical checks pass.
 
 The prompt is a starting experiment, not a guarantee of a particular outcome from any model.
+
+---
+
+**Attribution:** Operation AUTOPILOT — Bobby Falero, FALE Network Solutions ([falenetwork.com](https://falenetwork.com)). [Source repository](https://github.com/CyberSecFale/FNS-Operation-AUTOPILOT) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). AI-JAKK assisted with research and documentation. © 2026 FALE Network Solutions, to the extent it holds applicable rights.

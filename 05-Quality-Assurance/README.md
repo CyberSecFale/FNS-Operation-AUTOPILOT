@@ -34,3 +34,7 @@ The moving fixture should pass; the frozen fixture should fail the sampled-frame
 - Has the creator approved this exact private final before any publication?
 
 A failed creative criterion cannot be overridden by a passing automated report. Revise, retry within budget, or change the plan with the director.
+
+---
+
+**Attribution:** Operation AUTOPILOT — Bobby Falero, FALE Network Solutions ([falenetwork.com](https://falenetwork.com)). [Source repository](https://github.com/CyberSecFale/FNS-Operation-AUTOPILOT) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). AI-JAKK assisted with research and documentation. © 2026 FALE Network Solutions, to the extent it holds applicable rights.

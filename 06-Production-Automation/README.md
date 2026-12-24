@@ -29,3 +29,7 @@ Use unique filenames, no overwrite by default, retain raw takes separately, and 
 Choose materially original stories; recurring cast does not mean near-identical scripts. Review [YouTube monetization policies](https://support.google.com/youtube/answer/1311392), [AI disclosure guidance](https://support.google.com/youtube/answer/14328491) and [audience classification](https://support.google.com/youtube/answer/9528076) before any upload. Do not assume synthetic content will be eligible for revenue. Use official APIs only when authorized, and never store tokens, passwords or account details in a public repository.
 
 Start with a private pilot, then a small reviewable reserve. Measure production time, quality failures, cost per accepted clip, and audience engagement after approved releases. No scheduled posting, billing integration or automatic deployment is implemented in this repository.
+
+---
+
+**Attribution:** Operation AUTOPILOT — Bobby Falero, FALE Network Solutions ([falenetwork.com](https://falenetwork.com)). [Source repository](https://github.com/CyberSecFale/FNS-Operation-AUTOPILOT) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). AI-JAKK assisted with research and documentation. © 2026 FALE Network Solutions, to the extent it holds applicable rights.

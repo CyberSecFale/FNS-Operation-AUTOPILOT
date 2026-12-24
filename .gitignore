@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 FALE Network Solutions
+# SPDX-License-Identifier: Apache-2.0
 # Local/generated outputs and credentials — keep these out of public commits
 __pycache__/
 *.pyc

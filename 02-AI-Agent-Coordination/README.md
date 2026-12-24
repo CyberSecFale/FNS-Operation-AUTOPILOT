@@ -20,3 +20,7 @@ Parallelize independent research, writing, and QA preparation. The producer cann
 A coordinator should not fabricate performance results or supervise agents through invented logs. Keep actual tool receipts and status states. The team must also respect approved access: do not send confidential internal records with a public tutorial.
 
 [Next: video production](../03-Video-Production/README.md)
+
+---
+
+**Attribution:** Operation AUTOPILOT — Bobby Falero, FALE Network Solutions ([falenetwork.com](https://falenetwork.com)). [Source repository](https://github.com/CyberSecFale/FNS-Operation-AUTOPILOT) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). AI-JAKK assisted with research and documentation. © 2026 FALE Network Solutions, to the extent it holds applicable rights.

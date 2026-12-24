@@ -22,3 +22,7 @@ Describe cast, setting, visual anchors, shot timing and visible action. Use orig
 An actual moving video file must exist, decode successfully, meet target duration and aspect, and show the intended physical motion without material drift. Human review must still approve the footage.
 
 [Next: coordinating AI agents](../02-AI-Agent-Coordination/README.md)
+
+---
+
+**Attribution:** Operation AUTOPILOT — Bobby Falero, FALE Network Solutions ([falenetwork.com](https://falenetwork.com)). [Source repository](https://github.com/CyberSecFale/FNS-Operation-AUTOPILOT) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). AI-JAKK assisted with research and documentation. © 2026 FALE Network Solutions, to the extent it holds applicable rights.

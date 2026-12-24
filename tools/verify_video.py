@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 FALE Network Solutions
+# SPDX-License-Identifier: Apache-2.0
+# Operation AUTOPILOT — https://falenetwork.com
 """Read-only integrity checks for a video in an educational workflow.
 
 Does not establish AI provenance, inspect visual quality, or authorize publishing.
