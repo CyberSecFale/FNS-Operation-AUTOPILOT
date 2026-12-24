@@ -1,0 +1,16 @@
+# Local/generated outputs and credentials — keep these out of public commits
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+*.mp4
+*.mov
+*.wav
+*.gif
+runs/
+private/
+assets/
+logs/
+*.sqlite*
